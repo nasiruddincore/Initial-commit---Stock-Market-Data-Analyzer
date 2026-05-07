@@ -1,0 +1,19 @@
+
+STOCK MARKET ANALYSIS REPORT
+============================
+
+Ticker: AAPL
+
+Highest Price: Ticker
+AAPL    258.686881
+dtype: float64
+Lowest Price: Ticker
+AAPL    122.210219
+dtype: float64
+
+Volatility: 0.013451987319531664
+
+Average Daily Return:
+0.0014976240532174482
+
+Analysis Completed Successfully.
